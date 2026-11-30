@@ -116,8 +116,8 @@ android {
         applicationId = "com.example.spikivegcs"
         minSdk = 33
         targetSdk = 36
-        versionCode = 20
-        versionName = "1.7.2"
+        versionCode = 21
+        versionName = "1.7.3"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
